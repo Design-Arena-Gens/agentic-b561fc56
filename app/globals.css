@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: only light;
+}
+
+body {
+  @apply bg-parchment text-grape antialiased;
+}
+
+.gradient-backdrop {
+  background: linear-gradient(180deg, rgba(255, 253, 247, 0.92) 0%, rgba(250, 244, 232, 0.95) 100%);
+}
+
+.golden-blur {
+  position: absolute;
+  inset: auto;
+  width: 32rem;
+  height: 32rem;
+  background: radial-gradient(circle, rgba(199, 154, 86, 0.2) 0%, rgba(199, 154, 86, 0) 65%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.soft-shadow {
+  box-shadow: 0 30px 60px rgba(199, 154, 86, 0.25);
+}
+
+.verse-highlight {
+  background: linear-gradient(120deg, rgba(199, 154, 86, 0.35), rgba(199, 154, 86, 0));
+}
+
+.script-divider {
+  background-image: linear-gradient(90deg, transparent, rgba(199, 154, 86, 0.5), transparent);
+  height: 2px;
+  width: min(480px, 100%);
+  margin: 0 auto;
+}
+
+.floating-orb {
+  position: absolute;
+  width: 12rem;
+  height: 12rem;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(199, 154, 86, 0.25), rgba(199, 154, 86, 0));
+  filter: blur(10px);
+  opacity: 0.8;
+}
